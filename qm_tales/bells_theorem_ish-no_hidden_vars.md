@@ -1,11 +1,10 @@
 # теорема Белла типа
 
 <p align="center">
-  <img src="assets/bells_theorem_ish-no_hidden_vars/1.jpg" width="240" alt="Белл">
-  <img src="assets/bells_theorem_ish-no_hidden_vars/2.jpg" width="240" alt="Сапоги">
-  <img src="assets/bells_theorem_ish-no_hidden_vars/3.jpg" width="240" alt="кот Шрёдингера">
+  <img src="assets/bells_theorem_ish-no_hidden_vars/2.jpg" width="180" alt="Сапоги">
+  <img src="assets/bells_theorem_ish-no_hidden_vars/1.jpg" width="300" alt="Белл">
+  <img src="assets/bells_theorem_ish-no_hidden_vars/3.jpg" width="120" alt="кот Шрёдингера">
 </p>
-
 
 Как только изобрели квантовую механику, все сразу стали шутить про носки. Типа когда один носок надеваешь на левую ногу, то второй носок, где бы он не был, хоть на другом краю Вселенной, автоматически становится правым.
 
