@@ -1,4 +1,4 @@
-# теорема Белла типа
+# Теорема Белла типа
 
 <p align="center">
   <img src="assets/bells_theorem_ish-no_hidden_vars/2.jpg" width="180" alt="Сапоги">
