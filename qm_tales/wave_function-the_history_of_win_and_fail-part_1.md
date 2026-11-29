@@ -2,10 +2,13 @@
 
 # Волновая функция. История вина и фейла. (Фейл победил.)
 
-![Гейзенберг](assets/wave_function-the_history_of_win_and_fail-part_1/1.jpg)
-![Шрёдингер](assets/wave_function-the_history_of_win_and_fail-part_1/2.jpg)
-![Эйнштейн](assets/wave_function-the_history_of_win_and_fail-part_1/3.jpg)
-![Джойс](assets/wave_function-the_history_of_win_and_fail-part_1/4.jpg)
+<p align="center">
+  <img src="assets/wave_function-the_history_of_win_and_fail-part_1/1.jpg" width="180" alt="Гейзенберг">
+  <img src="assets/wave_function-the_history_of_win_and_fail-part_1/2.jpg" width="180" alt="Шрёдингер">
+  <img src="assets/wave_function-the_history_of_win_and_fail-part_1/3.jpg" width="180" alt="Эйнштейн">
+  <img src="assets/wave_function-the_history_of_win_and_fail-part_1/4.jpg" width="180" alt="Джойс">
+</p>
+
 
 Когда только открыли квантовую механику сразу начался тупёж за континуальность, типо всё непрерывно и гладко должно быть, а оно скачет. Тупили бы и тупили, но нет, нашлись два чудака.
 
